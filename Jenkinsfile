@@ -6,8 +6,8 @@ pipeline {
         APP_IMAGE = 'lab30-springboot'
         CONTAINER_NAME = 'lab30-app'
         // Use the installed JDK because the Jenkins service currently starts with a JRE-only environment.
-        JAVA_HOME = 'C:\\Program Files\\Java\\jdk-25.0.2'
-        PATH+JDK = 'C:\\Program Files\\Java\\jdk-25.0.2\\bin'
+        JAVA_HOME = 'C:/Program Files/Java/jdk-25.0.2'
+        PATH = "C:/Program Files/Java/jdk-25.0.2/bin;${env.PATH}"
     }
     stages {
         stage('Checkout') {
